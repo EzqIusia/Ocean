@@ -1,5 +1,5 @@
 # Ocean
-[Download Ocean](https://github.com/Ezqlusia/FireBox/releases)
+[Download Ocean](https://github.com/EzqIusia/Ocean/releases)
 
 Protokol Proxy Yang Didukung :
 - SOCKS (4/4a/5)
